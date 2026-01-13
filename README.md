@@ -18,13 +18,13 @@ npm install @shrpne/pinia-colada-plugin-save-key
 ## Usage
 
 ```js
-import { PiniaColadaSaveKey } from '@shrpne/pinia-colada-plugin-save-key'
+import { PiniaColadaSaveKey } from '@shrpne/pinia-colada-plugin-save-key';
 
 // Pass the plugin to Pinia Colada options
 app.use(PiniaColada, {
   // ...
   plugins: [PiniaColadaSaveKey()],
-})
+});
 ```
 
 Once installed, each query entry will expose `entry.ext.dataKey` after a successful fetch.
